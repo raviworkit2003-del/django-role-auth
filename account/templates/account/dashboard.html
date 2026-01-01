@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<htmnl>
+    <head>
+        <title>dashboard</title>
+    </head>
+    <body>
+    <h1>Welcome {{ request.user.username }}</h1>
+    <a href="{% url 'logout' %}">Logout</a>
+    <body>
+</html>
